@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <header class="theme-toggle-header">
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </header>
+    <main>
+        <article data-testid="test-profile-card" class="profile-card">
+            <header>
+                <figure>
+                    <img data-testid="test-user-avatar" src="https://via.placeholder.com/150" alt="User avatar of John Doe" />
+                    <figcaption>Profile Picture</figcaption>
+                </figure>
+            </header>
+
+            <div class="content">
+                <h2 data-testid="test-user-name">Jonathan David</h2>
+
+                <section>
+                    <p data-testid="test-user-bio">
+                        A passionate frontend developer with a love for creating accessible and responsive web applications.
+                        Always eager to learn new technologies and contribute to open-source projects.
+                    </p>
+                </section>
+
+                <section>
+                    <h3>Current Time</h3>
+                    <time data-testid="test-user-time" aria-live="polite">Loading...</time>
+                </section>
+
+                <nav data-testid="test-user-social-links">
+                    <h3>Social Links</h3>
+                    <ul>
+                        <li><a data-testid="test-user-social-twitter" href="https://twitter.com/johndoe" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                        <li><a data-testid="test-user-social-github" href="https://github.com/johndoe" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a data-testid="test-user-social-linkedin" href="https://linkedin.com/in/johndoe" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    </ul>
+                </nav>
+
+                <section>
+                    <h3>Hobbies</h3>
+                    <ul data-testid="test-user-hobbies">
+                        <li>Coding</li>
+                        <li>Reading</li>
+                        <li>Hiking</li>
+                        <li>Photography</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3>Dislikes</h3>
+                    <ul data-testid="test-user-dislikes">
+                        <li>Spam emails</li>
+                        <li>Traffic jams</li>
+                        <li>Bad coffee</li>
+                    </ul>
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <script src="profile.js"></script>
+</body>
+</html>
